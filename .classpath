@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER"/>
+	<classpathentry kind="src" path="code"/>
+	<classpathentry kind="src" path="PhanBoTuDong_Refactored/src"/>
+	<classpathentry kind="src" path="PhanBoTuDong_Refactored/test"/>
+	<classpathentry kind="src" path="PhanBoTuDong/src"/>
+	<classpathentry kind="src" path="PhanBoTuDong/test"/>
+	<classpathentry kind="output" path="PhanBoTuDong/bin"/>
+</classpath>
